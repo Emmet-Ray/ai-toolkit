@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Reviewer"
+  short_description: "依据设计原则审查已有作品，指出视觉问题、具体改法与验证方法"
+  default_prompt: "使用 $design-reviewer 审查这份设计，按影响排序说明问题、违反的原则和改法，能展示改动前后对比图时请直接附图。"
